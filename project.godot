@@ -1,0 +1,16 @@
+[application]
+config/name="Cat Rescue 3D"
+run/main_scene="res://main.tscn"
+config/features=PackedStringArray("4.3", "Forward Plus")
+
+[display]
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/stretch/mode="canvas_items"
+
+[input]
+move_forward={"deadzone":0.2,"events":[{"type":"key","physical_keycode":87,"unicode":119}]}
+move_backward={"deadzone":0.2,"events":[{"type":"key","physical_keycode":83,"unicode":115}]}
+move_left={"deadzone":0.2,"events":[{"type":"key","physical_keycode":65,"unicode":97}]}
+move_right={"deadzone":0.2,"events":[{"type":"key","physical_keycode":68,"unicode":100}]}
+interact={"deadzone":0.2,"events":[{"type":"key","physical_keycode":69,"unicode":101}]}
